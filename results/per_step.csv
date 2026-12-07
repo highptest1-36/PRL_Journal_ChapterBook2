@@ -1,0 +1,20 @@
+step_id,step,tp,fp,fn,precision,recall,f1
+3,Install front chassis,16,0,3,1.000,0.842,0.914
+5,Remove front chassis,0,0,1,,0.000,0.000
+6,Install front chassis pin,10,0,10,1.000,0.500,0.667
+8,Remove front chassis pin,0,0,2,,0.000,0.000
+9,Install rear chassis,19,0,2,1.000,0.905,0.950
+11,Remove rear chassis,7,0,8,1.000,0.467,0.636
+12,Install short rear chassis,12,1,1,0.923,0.923,0.923
+14,Remove short rear chassis,0,0,1,,0.000,0.000
+15,Install front rear chassis pin,13,0,19,1.000,0.406,0.578
+17,Remove front rear chassis pin,3,0,12,1.000,0.200,0.333
+18,Install rear rear chassis pin,13,1,19,0.929,0.406,0.565
+20,Remove rear rear chassis pin,0,0,14,,0.000,0.000
+21,Install front bracket,5,0,13,1.000,0.278,0.435
+23,Remove front bracket,0,0,1,,0.000,0.000
+24,Install front bracket screw,15,3,1,0.833,0.938,0.882
+26,Remove front bracket screw,0,0,1,,0.000,0.000
+27,Install front wheel assembly,2,1,15,0.667,0.118,0.200
+30,Install rear wheel assembly,5,0,23,1.000,0.179,0.303
+32,Remove rear wheel assembly,0,0,14,,0.000,0.000

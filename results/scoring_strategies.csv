@@ -1,0 +1,7 @@
+strategy,prompt_family,cooldown_frames,threshold,f1,precision,recall,tp,fp,fn,mean_delay_s
+baseline,action,60,0.285,0.425,0.631,0.321,77,45,163,113.7
+hierarchical,hierarchical,60,0.285,0.348,0.316,0.388,73,158,115,71.1
+td_clip,action,60,0.285,0.423,0.385,0.469,82,131,93,73.2
+baseline,action,30,0.285,0.437,0.630,0.335,80,47,159,
+observation,observation,30,0.24,0.379,0.305,0.500,79,180,,
+short,step_description,30,0.24,0.396,0.318,0.524,76,163,,

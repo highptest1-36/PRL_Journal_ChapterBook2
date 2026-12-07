@@ -1,0 +1,6 @@
+backbone,parameters_m,device,power_mode_w,threshold,cooldown_frames,f1,precision,recall,tp,fp,fn,wall_time_s,source_frames_per_s,encoded_frames_per_s,nominal_energy_per_encoded_frame_j
+CLIP ViT-B/32,151,GPU,25,0.285,30,0.437,0.630,0.335,80,47,159,532.4,169.2,16.9,1.5
+CLIP ViT-B/32,151,CPU,15,0.285,30,0.437,0.630,0.335,80,47,159,2460.6,36.6,3.7,4.1
+CLIP ViT-B/16,150,GPU,25,0.285,30,0.375,0.395,0.357,70,107,126,863.2,104.4,10.4,2.4
+SigLIP ViT-B/16,203,GPU,25,0.095,60,0.348,0.290,0.434,92,225,120,,,,
+MobileCLIP-S2,35,GPU,25,0.26,30,0.267,0.441,0.191,45,57,190,,78.8,,

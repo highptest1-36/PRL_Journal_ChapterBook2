@@ -1,0 +1,8 @@
+method,training_data,f1,pos,mean_delay_s,source
+B1,real+synthetic,0.779,0.570,14.9,Schoonbeek et al. WACV 2024 Table 4
+B2,real+synthetic,0.860,0.731,22.3,Schoonbeek et al. WACV 2024 Table 4
+B3,real+synthetic,0.883,0.797,22.4,Schoonbeek et al. WACV 2024 Table 4
+B1-S,synthetic,0.206,0.014,36.9,Schoonbeek et al. WACV 2024 Table 4
+B2-S,synthetic,0.573,0.240,44.4,Schoonbeek et al. WACV 2024 Table 4
+B3-S,synthetic,0.734,0.597,49.5,Schoonbeek et al. WACV 2024 Table 4
+this_study,none,0.437,0.089,113.7,delay measured with a cool-down of 60 frames
