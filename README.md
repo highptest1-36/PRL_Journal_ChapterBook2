@@ -1,5 +1,13 @@
 # Procedure Step Recognition in Egocentric Video Using Vision Language Models and State Constraints on Edge Hardware
 
+**Authors:** Cao-Phuc Ha<sup>1,*</sup>, Vu Minh Anh Nguyen<sup>1,*</sup>, Trung Nguyen Quoc<sup>1,2</sup>,
+Huy Nguyen Xuan<sup>1</sup>, Vinh Truong Hoang<sup>3</sup>
+
+<sup>1</sup> Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam<br>
+<sup>2</sup> Department of Cybernetics and Biomedical Engineering, VSB-Technical University of Ostrava, Czechia<br>
+<sup>3</sup> Faculty of Information Technology, Ho Chi Minh City Open University, Vietnam<br>
+<sup>*</sup> These authors contributed equally to this work.
+
 This repository is the project page of a study on training-free procedure step recognition. It presents the system
 architecture, the evaluation protocol, the main results and the configuration used in the experiments. The
 implementation is not distributed here; it is available to editors and reviewers on request (see
@@ -181,7 +189,7 @@ If you refer to this work, please cite:
 ```bibtex
 @misc{ha2026procedure,
   title  = {Procedure step recognition in egocentric video using vision language models and state constraints on edge hardware},
-  author = {Cao-Phuc Ha and Anh Nguyen Vu Minh and Trung Nguyen Quoc and Huy Nguyen Xuan and Vinh Truong Hoang},
+  author = {Cao-Phuc Ha and Vu Minh Anh Nguyen and Trung Nguyen Quoc and Huy Nguyen Xuan and Vinh Truong Hoang},
   year   = {2026},
   note   = {Manuscript},
   url    = {https://github.com/highptest1-36/PRL_Journal_ChapterBook2}
