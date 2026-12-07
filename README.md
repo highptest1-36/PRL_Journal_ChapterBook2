@@ -1,7 +1,11 @@
 # Procedure Step Recognition in Egocentric Video Using Vision Language Models and State Constraints on Edge Hardware
 
-**Authors:** Cao-Phuc Ha<sup>1,*</sup>, Vu Minh Anh Nguyen<sup>1,*</sup>, Trung Nguyen Quoc<sup>1,2</sup>,
-Huy Nguyen Xuan<sup>1</sup>, Vinh Truong Hoang<sup>3</sup>
+**Authors:**
+[Cao-Phuc Ha](https://orcid.org/0009-0004-7024-5166)<sup>1,*</sup>,
+[Vu Minh Anh Nguyen](https://orcid.org/0009-0007-8206-3329)<sup>1,*</sup>,
+[Trung Nguyen Quoc](https://orcid.org/0000-0002-5500-3554)<sup>1,2</sup>,
+[Huy Nguyen Xuan](https://orcid.org/0009-0007-4947-4003)<sup>1</sup>,
+[Vinh Truong Hoang](https://orcid.org/0000-0002-3464-3894)<sup>3</sup>
 
 <sup>1</sup> Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam<br>
 <sup>2</sup> Department of Cybernetics and Biomedical Engineering, VSB-Technical University of Ostrava, Czechia<br>
